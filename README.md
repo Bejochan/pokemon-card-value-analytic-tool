@@ -29,7 +29,7 @@ Sistem ini memecahkan empat tantangan utama ekosistem kartu koleksi (TCG):
 
 ---
 
-## Anggota Kelompok (Kelas D4 Sains Data Terapan B - 2024)
+## Anggota Kelompok
 
 | No | Nama Mahasiswa | NRP | Akun GitHub | Peran Utama dalam Proyek |
 | :---: | :--- | :---: | :---: | :--- |
@@ -258,7 +258,7 @@ pokemon-card-value-analytic-tool/
 │   │   ├── live_card_condition_test.py         # Pengujian deteksi cacat secara langsung via kamera
 │   │   └── legacy_mobilenet/                   # Arsip baseline MobileNetV3 untuk komparasi model
 │   │
-│   ├── notebooks/                              # Eksperimen & Evaluasi (13 Jupyter Notebooks)
+│   ├── notebooks/                              # Eksperimen & Evaluasi (12 Jupyter Notebooks)
 │   │   ├── analitik_harga_kartu_pokemon.ipynb      # Analisis pergerakan harga & distribusi kelangkaan
 │   │   ├── eda_card_condition_v5.ipynb             # EDA dataset Roboflow Card Condition v5
 │   │   ├── eda_condition_card_roboflow.ipynb       # Eksplorasi awal dataset Roboflow Card Grader
@@ -270,7 +270,6 @@ pokemon-card-value-analytic-tool/
 │   │   ├── model_comparison_card_identifier.ipynb  # Komparasi akurasi MobileNetV3 vs CLIP ViT-B-32
 │   │   ├── modeling_card_condition.ipynb           # Pelatihan dan evaluasi komparasi YOLO V3, V5, & V6.1
 │   │   ├── test_card_condition_grader.ipynb        # Pengujian deteksi cacat Roboflow fallback
-│   │   ├── test_card_condition_retrain.ipynb       # Pelatihan ulang dan evaluasi mAP model YOLO
 │   │   └── valuation_analytics.ipynb               # Analisis mendalam formula valuasi & pasar
 │   │
 │   ├── fetch_pokemon_data.py                   # Pengambil katalog mentah dari pokemontcg.io v2 API
